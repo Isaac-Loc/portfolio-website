@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
-import PortraitFlip from './PortraitFlip.jsx'
-import Marquee from './Marquee.jsx'
+import Portrait from './Portrait.jsx'
 
 const ROMAN = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]
 const toRoman = (n) => ROMAN.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v } return s }, '')
@@ -27,9 +26,7 @@ function useRotate(list, ms = 2600) {
 }
 
 // Hero: the name set in a straight script line (was arched, straightened at the user's request 2026-11-27), with the city in small
-// caps beneath it; on the right, the portrait as a screen-printed tee graphic
-// that flips over to the real photo (PortraitFlip). The ticker runs along the bottom of
-// the hero so it is part of the first screen.
+// caps beneath it; on the right, the photo on a stitched shirt-black panel (Portrait).
 export default function Hero({ site }) {
   const i = useRotate(site.roles)
   const go = (id) => (e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }) }
@@ -57,9 +54,8 @@ export default function Hero({ site }) {
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer"><Icon name="linkedin" />LinkedIn</a>
           </nav>
         </div>
-        <PortraitFlip site={site} />
+        <Portrait site={site} />
       </div>
-      <Marquee items={site.marquee} />
     </section>
   )
 }

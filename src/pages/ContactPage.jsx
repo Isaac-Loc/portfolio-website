@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import PrintPortrait from '../components/PrintPortrait.jsx'
 
 // The Contact page (#/contact), designed as a postcard that fits one screen: on the left, ruled lines for the
 // message ("Dear Isaac, ...") and a signature line where the sender's name is written in script; on the right, a
-// perforated stamp carrying the tee-print portrait, the printed address, the reply-to fields and the send button.
+// perforated stamp carrying the portrait photo, the printed address, the reply-to fields and the send button.
 // While sending, airmail stripes march along the card's top and bottom edges. A successful send stamps a NEW YORK
 // postmark over the stamp; on desktop the card then shrinks and slides into an envelope, the flap folds shut with a
 // denim "IL" seal, and the envelope flies off to the top right (on phones the card flies off on its own). A fresh
@@ -169,7 +168,7 @@ export default function ContactPage({ site }) {
                 <p className="pc-postage" aria-hidden="true">Post card<br /><span>{site.city} · Buffalo</span></p>
                 <div className="pc-stamp" aria-hidden="true">
                   <div className="pc-stamp-inner">
-                    <PrintPortrait src={site.photos.me} alt="" />
+                    <img src={site.photos.me} alt="" />
                     <span className="pc-stamp-cap">{site.print.date}</span>
                   </div>
                 </div>
