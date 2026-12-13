@@ -13,10 +13,9 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/isaac-loc',
   location: 'NYC / Buffalo, NY', // shown in the footer
   city: 'New York', // small caps under the hero's script wordmark (like the city line on the hoodie reference)
-  // caption on the hero's tee-print portrait: a small line over a big date (expected graduation, from the resume)
+  // caption on the hero portrait: a small line over a big date (expected graduation, from the resume)
   print: { kicker: 'Computer Science · University at Buffalo', date: '05.2027' },
-  // the ticker band under the hero
-  marquee: ['Full Stack Development', 'Embedded Systems', 'React & Next.js', 'C++ & ESP32', 'New York', 'Buffalo'],
+
   tagline: 'Software engineer from embedded firmware to full stack.',
   roles: ['Software Engineer', 'Full Stack Developer', 'Embedded Developer', 'Computer Science, University at Buffalo'], // cycled (fade) under the hero wordmark
   about: {

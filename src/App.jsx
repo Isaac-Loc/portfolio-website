@@ -12,10 +12,12 @@ import Skills from './components/Skills.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 import useRoute from './hooks/useRoute.js'
 import useReveal from './hooks/useReveal.js'
+import useSectionGate from './hooks/useSectionGate.js'
 
 export default function App() {
   const route = useRoute()
   useReveal(route)
+  useSectionGate(route)
   return (
     <>
       <Header name={site.name} route={route} />
