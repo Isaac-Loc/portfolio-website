@@ -211,6 +211,8 @@ img { max-width: 100%; }
   background: var(--stitch) top / 100% 1px no-repeat, var(--stitch) bottom / 100% 1px no-repeat;
 }
 .section::before { top: 0; }
+.section { scroll-margin-top: -.6rem; } /* jumping to a section tucks its stitching under the header, leaving just the header line */
+.section:last-child { min-height: calc(100svh - var(--header-h) - 6rem); } /* lets the short last section scroll up that far too */
 .section-inner { width: var(--page-w); margin: 0 auto; transition: opacity .5s var(--ease); }
 /* not scrolled to yet (useSectionGate); keyboard focus inside still shows it */
 .section.waiting:not(:focus-within) .section-inner { opacity: 0; }

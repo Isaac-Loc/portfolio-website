@@ -329,3 +329,4 @@ Source of truth for content is the user's resume (`Isaac_Loc_Resume.pdf`). Only 
 - **2026-12-13 (double stitching)**: The dividers are two dashed rows set apart, like the seam on the trial door transition, across the whole width; the header keeps its single hairline (user feedback).
 - **2026-12-13 (hidden until scrolled to)**: Full-screen sections were tried and replaced: sections keep their natural height, and every home section's content stays invisible until its top passes 70% of the screen height (or the page is at its end), hiding again when scrolled back up (`hooks/useSectionGate.js`, `.section.waiting`). The dividers stay visible. Stitching rows are close together.
 - **2026-12-13 (release)**: Removed the stitching above the footer; merged `dev` into `main` (user request).
+- **2026-12-13 (clean nav line)**: Jumping to a section now scrolls slightly past its top, so the section's stitching hides under the header and only the header's single line shows.
